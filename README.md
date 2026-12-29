@@ -1,5 +1,5 @@
-<h1 align="center">Jawad Ahmad</h1>
-<p align="center"><strong>AI Engineer · Agentic AI · Computer Vision</strong></p>
+![Jawad Ahmad — AI Engineer, Agentic AI and Computer Vision](./jawad-ahmad.svg)
+
 <p align="center">
   Peshawar, Pakistan &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/jawad-ahmad-/">LinkedIn</a> &nbsp;·&nbsp;
