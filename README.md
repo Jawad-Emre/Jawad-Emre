@@ -6,7 +6,9 @@
   <a href="mailto:jawadahmad555777@gmail.com">Email</a>
 </p>
 
-I build AI agents that use tools and retain context across interactions. I evaluate large language models (LLMs), retrieval-augmented generation (RAG) systems, and AI agents. I also train and evaluate computer vision models.
+I’m Jawad Ahmad, an AI engineer building tool-using agents, retrieval-augmented generation (RAG) systems, and computer vision models. My projects range from a Gmail agent that drafts replies for human review to an AI tutor that cites students’ course materials.
+
+I evaluate LLMs, RAG pipelines, and agents by checking what they retrieve, how well their answers match the evidence, and which actions they take. To keep workflows reliable and efficient, I test fallbacks, prevent duplicate actions during retries, run independent tasks in parallel, and track end-to-end latency.
 
 ## Featured work
 
