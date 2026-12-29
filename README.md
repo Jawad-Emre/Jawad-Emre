@@ -6,9 +6,7 @@
   <a href="mailto:jawadahmad555777@gmail.com">Email</a>
 </p>
 
-I build AI agents that use tools, remember context, and ask for human review. I also train and evaluate computer vision models. A question connects these projects for me: **when should a system act on a prediction, and when should it ask for help?**
-
-I’m open to AI engineering roles and funded master’s opportunities in applied AI.
+I build AI agents that use tools and retain context across interactions. I evaluate large language models (LLMs), retrieval-augmented generation (RAG) systems, and AI agents. I also train and evaluate computer vision models.
 
 ## Featured work
 
